@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            width: 500px;
+            border: collapse;
+            position: relative;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgray;
+        }
+        thead, tfoot {
+            background-color: #383838;
+            color: white;
+        }
+
+        thead > tr > th {
+            position:sticky;
+            top: -1px;
+            background-color: #383838;
+        }
+
+        /*
+        tbody > tr:nth-child(2n) {
+            background-color: lightgray;
+        }
+
+            tr:nth-child(2n) pseudo-classe) - (2n) ou (odd)-> ímpar ou (even)-> par
+
+            Se estiver trabalhando com imagem de fundo pode usar cores nas linhas da tabela: */
+            tbody > tr:nth-child(odd) { 
+            /*(ou 2n-1) */
+                background-color: white;
+                /* font-weight: bold; */
+                }
+
+            tbody > tr:nth-child(even) { 
+                /* ou 2n) */
+                background-color: lightgray;
+                /* text-decoration: underline; */
+                }
+            */
+
+        td.num {
+            text-align: right;
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1>Uso de tabelas grandes</h1>
+    <!--
+        ANATOMIA PARA TABELAS GRANDES TABLE
+        CAPTION - legenda da tabela
+        THEAD
+            TR, TD, TH
+        TBODY
+            TR, TD, TH
+        TFOOT
+            TR, TD, TH
+    -->
+
+    <table>
+        <caption>População das Unidades Federativas</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População 2026</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo (SP)</td>
+                <td class="num">46.179.008</td>
+            </tr>
+
+            <tr>
+                <td>Minas Gerais (MG)</td>
+                <td class="num">21.460.311</td>
+            </tr>
+            
+            <tr>
+                <td>Rio de Janeiro (RJ)</td>
+                <td class="num">17.225.410</td>
+            </tr>
+
+            <tr>
+                <td>Bahia (BH)</td>
+                <td class="num">14.889.472</td>
+            </tr>
+            
+            <tr>
+                <td>Paraná (PR)</td>
+                <td class="num">11.952.456</td>
+            </tr>
+            
+            <tr>
+                <td>Rio Grande do Sul (RS)</td>
+                <td class="num">11.233.317</td>
+            </tr>
+            
+            <tr>
+                <td>Pernambuco (PE)</td>
+                <td class="num">9.583.176</td>
+            </tr>
+            
+            <tr>
+                <td>Ceará (CE)</td>
+                <td class="num">9.302.211</td>
+            </tr>
+            
+            <tr>
+                <td>Pará (PA)</td>
+                <td class="num">8.690.745</td>   
+            </tr>
+
+            <tr>
+                <td>Santa Catarina (SC)</td>
+                <td class="num">8.312.759</td>   
+            </tr>
+
+            <tr>
+                <td>Goiás (GO)</td>
+                <td class="num">7.495.033</td>   
+            </tr>
+
+            <tr>
+                <td>Maranhão (MA)</td>
+                <td class="num">7.024.557</td>   
+            </tr>
+
+            <tr>
+                <td>Amazonas (AM)</td>
+                <td class="num">4.360.926</td>   
+            </tr>
+
+            <tr>
+                <td>Paraíba (PB)</td>
+                <td class="num">4.182.828</td>   
+            </tr>
+
+            <tr>
+                <td>Espírito Santo (ES)</td>
+                <td class="num">4.150.692</td>   
+            </tr>
+
+            <tr>
+                <td>Mato Grosso (MT)</td>
+                <td class="num">3.950.330</td>   
+            </tr>
+
+            <tr>
+                <td>Rio Grande do Norte (RN)</td>
+                <td class="num">3.463.737</td>   
+            </tr>
+
+            <tr>
+                <td>Piauí (PI)</td>
+                <td class="num">3.392.617</td>   
+            </tr>
+
+            <tr>
+                <td>Alagoas</td>
+                <td class="num">3.221.128</td>   
+            </tr>
+
+            <tr>
+                <td>Distrito Federal (DF)</td>
+                <td class="num">3.009.996</td>   
+            </tr>
+
+            <tr>
+                <td>Mato Grosso do Sul (MS)</td>
+                <td class="num">2.946.317</td>   
+            </tr>
+
+            <tr>
+                <td>Sergipe (SE)</td>
+                <td class="num">2.307.255</td>   
+            </tr>
+
+            <tr>
+                <td>Rondônia (RO)</td>
+                <td class="num">1.757.338</td>   
+            </tr>
+
+            <tr>
+                <td>Tocantins (TO)</td>
+                <td class="num">1.595.994</td>   
+            </tr>
+
+            <tr>
+                <td>Acre (AC)</td>
+                <td class="num">887.794</td>   
+            </tr>
+
+            <tr>
+                <td>Amapá (AP)</td>
+                <td class="num">809.953</td>   
+            </tr>
+
+            <tr>
+                <td>Roraima (RR)</td>
+                <td class="num">761.0121</td>   
+            </tr>
+
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th scope="row">Total de Habitantes</th>
+                <td class="num"><strong>214.211.951</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
+</body>
+</html>
