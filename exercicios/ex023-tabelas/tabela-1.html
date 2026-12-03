@@ -12,23 +12,22 @@
 
         table {
             width: 400px;
+            height: 400px;
             border-collapse: collapse;
-            /* border-collapse: separate; (padrão)5 */
-            border: 5px solid red;
         }
 
-        tr.linha {
-            background-color: gray;
-        }
 
         td {
             border: 1px solid black;
             padding: 8px;
+            text-align: center; /* alinhamento horizontal */
+            vertical-align: middle; /* alinhamento vertical */
         }
 
-        td.dado {
-            background-color: yellow;
+        .numero {
+            text-align: right;
         }
+
     </style>
 
 </head>
@@ -37,10 +36,10 @@
     
     <!--
     HIERARQUIA DE TABELAS (Simples)
-    TABLE = Tabela
+    TABLE = tabela
     TABLE ROW = linha de tabela
     TABLE HEADER =  cabeçalho de tabela
-    TABLE DATA = Dado de tabela 
+    TABLE DATA = dado de tabela 
 
     Fechamento das tags TR e TD é opcional
     (Melhor manter como o VS Code apresenta)
@@ -55,32 +54,24 @@
             <td>C1</td>
         </tr>
 
-        <tr class="linha"> <!-- Segunda linha -->
+        <tr> <!-- Segunda linha -->
             <td>A2</td>            
             <td>B2</td>
-            <td>C2</td>
+            <td class="numero">C2</td>
         </tr>
 
         <tr> <!-- Terceira linha -->
             <td>A3</td>
             <td>B3</td>
-            <td>C3</td>
+            <td class="numero">C3</td>
         </tr>
 
         <tr> <!-- Quarta linha -->
             <td>A4</td>
-            <td class="dado">B4</td>
+            <td>B4</td>
             <td>C4</td>
         </tr>
 
-        <tr>
-            <td>A5</td>
-            <td>B5</td>
-        </tr>
-
-        <tr>
-            <td>A6</td>
-        </tr>
     </table>
 </body>
 </html>
