@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabelas</title>
+    <title>Tabelas - 002</title>
     
     <style>
         body {
@@ -12,7 +12,7 @@
 
         table {
             width: 500px;
-            border: collapse;
+            border-collapse: collapse;
             position: relative;
         }
 
@@ -27,14 +27,15 @@
             padding: 10px;
             background-color: lightgray;
         }
+
         thead, tfoot {
             background-color: #383838;
             color: white;
         }
 
         thead > tr > th {
-            position:sticky;
-            top: -1px;
+            position: sticky; /* colar */
+            top: -1px;       /* para ajudar a colar */
             background-color: #383838;
         }
 
@@ -43,44 +44,45 @@
             background-color: lightgray;
         }
 
-            tr:nth-child(2n) pseudo-classe) - (2n) ou (odd)-> ímpar ou (even)-> par
+        tr:nth-child(2n) -> pseudo-classe - (2n) ou (odd)-> ímpar ou (even)-> par
 
-            Se estiver trabalhando com imagem de fundo pode usar cores nas linhas da tabela: */
-            tbody > tr:nth-child(odd) { 
-            /*(ou 2n-1) */
-                background-color: white;
-                /* font-weight: bold; */
-                }
+        (odd) e (even) utilizar se estiver trabalhando com imagem de fundo, pode usar cores nas linhas da tabela como abaixo: 
+        */
 
-            tbody > tr:nth-child(even) { 
-                /* ou 2n) */
-                background-color: lightgray;
-                /* text-decoration: underline; */
-                }
-            */
+        tbody > tr:nth-child(odd) { 
+        /* (ou 2n-1) */
+        background-color: white;
+        /* font-weight: bold; */
+        }
 
+        tbody > tr:nth-child(even) { 
+        /* (ou 2n) */
+        background-color: lightgray;
+        /* text-decoration: underline; */
+        }
+            
         td.num {
             text-align: right;
         }
-
     </style>
-
 </head>
 <body>
     <h1>Uso de tabelas grandes</h1>
     <!--
-        ANATOMIA PARA TABELAS GRANDES TABLE
-        CAPTION - legenda da tabela
-        THEAD
-            TR, TD, TH
-        TBODY
-            TR, TD, TH
-        TFOOT
-            TR, TD, TH
+        ANATOMIA PARA TABELAS GRANDES 
+            <table>
+                <caption> - legenda da tabela
+                <thead> - cabeça
+                    <tr> linha, <td> dado, <th> cabeçário/título
+                <tbody> - corpo
+                    <tr> linha, <td> dado, <th> cabeçário/título
+                <tfoot> - pé
+                    <tr> linha, <td> dado, <th> cabeçário/título
     -->
 
     <table>
         <caption>População das Unidades Federativas</caption>
+        <!-- Não tem <tr> nem <td> apenas texto -->
         <thead>
             <tr>
                 <th scope="col">Estado</th>
@@ -223,7 +225,6 @@
                 <td>Roraima (RR)</td>
                 <td class="num">761.0121</td>   
             </tr>
-
         </tbody>
 
         <tfoot>
@@ -234,6 +235,7 @@
         </tfoot>
     </table>
 
+    <p><strong>Parágrafos para testar o efeito sticky em manter o cabeçalho da tabela</strong></p>
     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos repellendus rerum temporibus animi suscipit maxime molestias, magni culpa corrupti. Tenetur quae non aspernatur error aperiam expedita vel assumenda odit.</p>
     <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque neque consectetur perferendis, placeat rerum distinctio rem libero obcaecati aut est repellat quae quaerat recusandae, eos autem tempora optio inventore accusamus.</p>
